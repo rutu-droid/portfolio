@@ -1,0 +1,37 @@
+Build a single-page, responsive portfolio website for Rutuja Guldagad, a Blockchain Developer based in Hyderabad, India. Use React + Tailwind CSS (or plain HTML/CSS/JS if simpler), with smooth scrolling, a sticky navbar, and a dark theme with a light/dark toggle.
+
+DESIGN
+- Modern, minimal, developer-focused look. Dark background, one accent color (electric purple or teal), clean sans-serif font for text and a monospace font for headings and code-style details.
+- Subtle animations only: fade-in on scroll, hover effects on cards, a typing effect for the hero tagline.
+- Fully mobile-friendly and fast-loading, with good accessibility (contrast, alt text, semantic HTML).
+
+SECTIONS (in order)
+1. Hero: "Rutuja Guldagad", "Blockchain Developer", tagline "I build smart contracts and Layer 1 blockchain infrastructure." Buttons: "View Projects", "Download Resume" (link to resume PDF), "Contact Me".
+2. About: 2+ years of experience building smart contracts and production blockchain infrastructure across Ethereum, BNB Smart Chain, Solana, TON and Cosmos. Led development of a Cosmos SDK Layer 1 blockchain, a Golang indexer and a blockchain explorer. Delivered 10+ projects covering DeFi staking, flash loans, NFT marketplaces and bridges, and RWA tokenization.
+3. Skills: grouped icon badges.
+   - Smart contracts: Solidity, Tact, Hardhat, Foundry, OpenZeppelin, Ethers.js
+   - Blockchain: Cosmos SDK, CosmWasm, IBC, LayerZero, The Graph, Hyperledger Fabric
+   - Languages: Go, JavaScript, SQL
+   - Backend and frontend: Node.js, Express.js, React, REST, GraphQL, gRPC, PostgreSQL, MongoDB
+   - DevOps: Git, GitHub Actions, Docker, CI/CD
+4. Experience: vertical timeline.
+   - Blockchain Developer, Jaisvik Software Solutions, Hyderabad (Nov 2025 - Present): Cosmos SDK Layer 1 with custom Go modules for staking, governance and token economics; IBC and CosmWasm integration; Golang indexer into PostgreSQL serving REST/gRPC/GraphQL; blockchain explorer; CI/CD with GitHub Actions and Docker.
+   - Freelance Blockchain Developer (Aug 2025 - Dec 2025): WFE token and staking platform; Koknizz e-commerce site.
+   - Freelance Smart Contract Developer (Jul 2026 - Present): TRDO fundraising platform smart contracts.
+   - Blockchain Developer, Codetentacles Technologies, Pune (Apr 2024 - Aug 2025): 6 blockchain projects, LayerZero NFT bridge, 5 third-party integrations, The Graph subgraphs.
+5. Projects: card grid, each with title, 2-line description, tech-stack tags, and GitHub / live demo buttons (placeholders if not available):
+   - Cosmos SDK Layer 1 Chain + Indexer + Explorer
+   - WFE Token and Staking Platform
+   - TRDO Fundraising Platform
+   - Intrana NFT Marketplace
+   - RatBits NFT Bridge (LayerZero)
+   - Bull Run Bond, SAGEBTC, WYSCALE Flash Loan, PiXL RWA
+   - Koknizz E-commerce
+6. Education: B.E. Information Technology, Savitribai Phule Pune University (2022, CGPA 8.17); PG Diploma in Fintech and Blockchain Development, C-DAC (2023).
+7. Contact: email rutudefi.sm@gmail.com, LinkedIn linkedin.com/in/rutuja-guldagad, GitHub [your link]. A simple contact form (mailto or Formspree) plus social icons.
+
+EXTRAS
+- Add SEO meta tags, Open Graph preview, and a favicon.
+- Footer with copyright and "Built with React".
+- Clean, commented, well-organized code, with all content in a single data file so I can edit it easily.
+- Give me deployment steps for Vercel or GitHub Pages.
